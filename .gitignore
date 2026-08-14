@@ -1,0 +1,36 @@
+# KiCad
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# ESP-IDF
+build/
+sdkconfig.old
+.vscode/
+managed_components/
+
+# 3D printing slicer caches and thumbnails
+*.3mf.bak
+*.gcode.bak
+*.chitu
+*.chitubox
+*.lychee
+*.lys
+*.ctb
+*.photon
+*.pwmo
+*.pwms
+*.pwmb
+*.sl1s
+PrusaSlicer/
+SuperSlicer/
+OrcaSlicer/
+Cura/
+*.thumbnails/
+.thumbnails/
+**/thumbnails/
+
+# OS junk
+.DS_Store
+Thumbs.db
