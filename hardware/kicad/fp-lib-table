@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SMIH") (type "KiCad") (uri "${KIPRJMOD}/library/footprints/SMIH.pretty") (options "") (descr ""))
+)
