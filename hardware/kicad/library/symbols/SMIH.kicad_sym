@@ -8,7 +8,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
+		(property "Reference" "RL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -112,7 +112,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 1.27 180)
+				(at 12.7 -1.27 180)
 				(length 2.54)
 				(name "COM"
 					(effects
@@ -148,7 +148,7 @@
 				)
 			)
 			(pin output line
-				(at 12.7 -1.27 180)
+				(at 12.7 1.27 180)
 				(length 2.54)
 				(name "NO"
 					(effects
