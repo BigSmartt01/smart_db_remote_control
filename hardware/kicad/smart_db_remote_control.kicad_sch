@@ -5248,6 +5248,12 @@
 		(uuid "28eab890-a07a-43cc-bd5f-2085dd74a494")
 	)
 	(junction
+		(at 104.14 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38dd7be0-93eb-436a-8acc-9275fa3a5e1f")
+	)
+	(junction
 		(at 388.62 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5779,6 +5785,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 116.84) (xy 104.14 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15afb0e8-37f3-4a5d-ada8-b1bf50bead54")
+	)
+	(wire
+		(pts
 			(xy 340.2391 168.91) (xy 340.2391 171.45)
 		)
 		(stroke
@@ -5916,6 +5932,16 @@
 			(type default)
 		)
 		(uuid "26b8df31-1296-4275-9ff7-6f641d5f0c95")
+	)
+	(wire
+		(pts
+			(xy 101.6 111.76) (xy 104.14 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27dfe616-cce0-4048-9575-fa3551a8522a")
 	)
 	(wire
 		(pts
@@ -6129,6 +6155,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 114.3) (xy 104.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efdc352-7b2d-45db-8b03-849997dff49c")
+	)
+	(wire
+		(pts
 			(xy 388.62 71.12) (xy 388.62 72.39)
 		)
 		(stroke
@@ -6206,6 +6242,16 @@
 			(type default)
 		)
 		(uuid "4960bc58-e67a-41a8-8ae6-a6f8a5e5461c")
+	)
+	(wire
+		(pts
+			(xy 101.6 116.84) (xy 104.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a64059a-b6c4-4ab6-b569-b376fb9c0add")
 	)
 	(wire
 		(pts
@@ -6899,6 +6945,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 109.22) (xy 104.14 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96531155-b118-4425-b5ca-379568a0fb8b")
+	)
+	(wire
+		(pts
 			(xy 144.78 179.07) (xy 146.05 179.07)
 		)
 		(stroke
@@ -7239,6 +7295,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 109.22) (xy 104.14 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ddc588-606a-4823-9a3e-2f1e986b7a92")
+	)
+	(wire
+		(pts
 			(xy 57.15 125.73) (xy 59.69 125.73)
 		)
 		(stroke
@@ -7456,6 +7522,16 @@
 			(type default)
 		)
 		(uuid "d3bda4ee-0c6a-4a8b-b1f6-dd293b9a7f74")
+	)
+	(wire
+		(pts
+			(xy 101.6 114.3) (xy 104.14 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d42606eb-1ddb-4d98-99f6-c4794c8bad89")
 	)
 	(wire
 		(pts
@@ -8306,6 +8382,16 @@
 			(justify left bottom)
 		)
 		(uuid "a85d1d61-b1d0-4897-9346-f8563e85a17e")
+	)
+	(label "VAC_out"
+		(at 104.14 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9aff04c-03df-4834-8fe8-1eb9010cea60")
 	)
 	(label "NO4"
 		(at 391.0391 156.21 0)
@@ -10964,6 +11050,84 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 104.14 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26bf0d73-ac33-49cb-8369-8406bd95bcfa")
+		(property "Reference" "#PWR022"
+			(at 104.14 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 121.92 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c5ab928-53e8-4318-b17f-bf3c7988d2a6")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -14026,6 +14190,84 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 104.14 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a4b804f-edc9-4c3d-8dba-eb8c03381acf")
+		(property "Reference" "#PWR028"
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 104.14 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 104.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39430ba9-b8a0-4572-9e19-3fe7a6382eff")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -18405,6 +18647,226 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "B4B-XH-A:B4B-XH-A")
+		(at 93.98 114.3 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f41b0abf-7958-4112-824e-3d4a9b03d737")
+		(property "Reference" "J2"
+			(at 93.98 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ZMPT101B"
+			(at 93.98 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "B4B-XH-A:JST_B4B-XH-A"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 4 position 0.098 (2.50mm)"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.00 mm"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "7/4/21"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "B4B-XH-A"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "20f328cf-c6f0-44c4-a6b5-c9aae9de4936")
+		)
+		(pin "2"
+			(uuid "8d210746-171f-4af7-8018-d993893d2fdb")
+		)
+		(pin "4"
+			(uuid "3cb8ecd4-1e14-4e91-9ba2-38ced9a55cb4")
+		)
+		(pin "1"
+			(uuid "cc7a6436-ad89-44f6-8555-6bb6cca9b43c")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "J2")
 					(unit 1)
 				)
 			)
