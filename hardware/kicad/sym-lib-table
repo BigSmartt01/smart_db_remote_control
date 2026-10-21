@@ -11,4 +11,7 @@
 	(lib (name "TBP01R1-508-08BE") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/TBP01R1-508-08BE.kicad_sym") (options "") (descr ""))
 	(lib (name "DEVKIT_V1_ESP32-WROOM-32") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/DEVKIT_V1_ESP32-WROOM-32.kicad_sym") (options "") (descr ""))
 	(lib (name "B3P-VH") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/B3P-VH.kicad_sym") (options "") (descr ""))
+	(lib (name "ZMPT101B") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/ZMPT101B.kicad_sym") (options "") (descr ""))
+	(lib (name "ADS1115IDGST") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/ADS1115IDGST.kicad_sym") (options "") (descr ""))
+	(lib (name "SJ2-35813A-SMT-TR") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/SJ2-35813A-SMT-TR.kicad_sym") (options "") (descr ""))
 )
