@@ -2747,6 +2747,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Fuse"
 			(pin_numbers
 				(hide yes)
@@ -4452,7 +4629,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_4ms_IC:LM358"
+		(symbol "PCM_4ms_IC:MCP6002"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4469,7 +4646,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "LM358"
+			(property "Value" "MCP6002"
 				(at 2.54 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4480,8 +4657,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
-				(at 0 0 0)
+			(property "Footprint" "PCM_4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
+				(at 13.716 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -4491,8 +4668,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/282/1/MCP6001_1R_1U_2_4_1_MHz_Low_Power_Op_Amp_DS20001733L.pdf"
+				(at 25.908 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -4502,8 +4679,8 @@
 					)
 				)
 			)
-			(property "Description" "LM358 Dual Opamp TSSOP-8"
-				(at 0 0 0)
+			(property "Description" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+				(at 18.542 -38.354 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -4513,7 +4690,7 @@
 					)
 				)
 			)
-			(property "Specifications" "LM358 Dual Opamp"
+			(property "Specifications" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
 				(at -2.54 -7.874 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4525,7 +4702,31 @@
 					(justify left)
 				)
 			)
-			(property "JLCPCB ID" "C7951"
+			(property "Manufacturer" "Microchip Technology"
+				(at -2.54 -9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Part Number" "MCP6002-I/SN"
+				(at -2.54 -10.922 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "JLCPCB ID" "C52064"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4534,6 +4735,18 @@
 					(font
 						(size 1.27 1.27)
 					)
+				)
+			)
+			(property "Production Stage" "A"
+				(at -2.54 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
 				)
 			)
 			(property "ki_locked" ""
@@ -4546,7 +4759,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LM358 TSSOP-8"
+			(property "ki_keywords" "MCP6002, R2R, rail to rail"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4568,7 +4781,7 @@
 					)
 				)
 			)
-			(symbol "LM358_1_1"
+			(symbol "MCP6002_1_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -4584,7 +4797,7 @@
 				(pin output line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4636,7 +4849,7 @@
 					)
 				)
 			)
-			(symbol "LM358_2_1"
+			(symbol "MCP6002_2_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -4688,7 +4901,7 @@
 				(pin output line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4704,7 +4917,7 @@
 					)
 				)
 			)
-			(symbol "LM358_3_1"
+			(symbol "MCP6002_3_1"
 				(rectangle
 					(start -2.54 3.81)
 					(end 2.54 -3.81)
@@ -7123,10 +7336,22 @@
 		(uuid "1adea084-fcfb-4377-bf23-bb3ffdfcc709")
 	)
 	(junction
+		(at 181.61 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d4869d6-2719-4642-8575-aa585d86b9f2")
+	)
+	(junction
 		(at 76.2 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "209e17bf-674b-4755-aa52-3aab68524915")
+	)
+	(junction
+		(at 199.39 247.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22d5916a-5bd2-41b0-a139-de7de554526b")
 	)
 	(junction
 		(at 78.74 214.63)
@@ -7247,6 +7472,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52904357-b8f1-4ca6-a40d-78d8b36cf1db")
+	)
+	(junction
+		(at 187.96 247.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5311ec9d-db1b-4302-9553-d78b5485d89d")
 	)
 	(junction
 		(at 340.36 138.43)
@@ -7465,12 +7696,6 @@
 		(uuid "ade818ef-2c64-4c28-b04f-624b00efc2a1")
 	)
 	(junction
-		(at 187.96 247.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aeb2b198-da12-4488-8949-3c6ad48af1e0")
-	)
-	(junction
 		(at 113.03 269.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7549,6 +7774,12 @@
 		(uuid "e5ba04ab-e1ce-46f1-9e07-ada14a60f0f6")
 	)
 	(junction
+		(at 184.15 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec2e1c70-2f3d-4e27-99cf-3fb4c1f747ac")
+	)
+	(junction
 		(at 78.74 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7577,6 +7808,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8354c28-27a0-4d6a-a603-ac6fdd8f5e15")
+	)
+	(junction
+		(at 187.96 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc95c1b2-444c-4628-8460-7b16a6800682")
 	)
 	(no_connect
 		(at 233.68 26.67)
@@ -7996,16 +8233,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 26.67) (xy 203.2 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11ac07a8-1095-418e-9226-abdc6321e9e2")
-	)
-	(wire
-		(pts
 			(xy 31.75 214.63) (xy 52.07 214.63)
 		)
 		(stroke
@@ -8186,6 +8413,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 255.27) (xy 199.39 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc240c0-6c3d-4cc7-a10a-5ebecd245cb0")
+	)
+	(wire
+		(pts
 			(xy 210.82 127) (xy 210.82 125.73)
 		)
 		(stroke
@@ -8226,6 +8463,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 34.29) (xy 177.8 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "214bb050-8990-4986-9e0e-d8779dda96a5")
+	)
+	(wire
+		(pts
 			(xy 100.33 214.63) (xy 100.33 215.9)
 		)
 		(stroke
@@ -8256,7 +8503,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 31.75) (xy 154.94 30.48)
+			(xy 143.51 30.48) (xy 143.51 29.21)
 		)
 		(stroke
 			(width 0)
@@ -9696,6 +9943,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 35.56) (xy 181.61 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a0821a6-9c63-4ff2-9fc3-0ade7dbaec50")
+	)
+	(wire
+		(pts
 			(xy 54.61 162.56) (xy 59.69 162.56)
 		)
 		(stroke
@@ -9836,6 +10093,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 52.07) (xy 257.81 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8437e08e-e964-4957-bcea-7ee73f368535")
+	)
+	(wire
+		(pts
 			(xy 231.14 124.46) (xy 234.95 124.46)
 		)
 		(stroke
@@ -9843,6 +10110,16 @@
 			(type default)
 		)
 		(uuid "844f0f96-32d5-4e07-a4f9-803213e9a00e")
+	)
+	(wire
+		(pts
+			(xy 181.61 35.56) (xy 181.61 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845de184-c29d-4d40-9d08-5d226043037a")
 	)
 	(wire
 		(pts
@@ -10456,6 +10733,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 247.65) (xy 190.5 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4a65513-f9da-4791-92c7-3aad1209d61e")
+	)
+	(wire
+		(pts
 			(xy 262.89 67.31) (xy 262.89 69.85)
 		)
 		(stroke
@@ -10616,17 +10903,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 247.65) (xy 187.96 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afcc38e4-4ca3-473c-a8e3-9506329a5f86")
-	)
-	(wire
-		(pts
-			(xy 152.4 36.83) (xy 154.94 36.83)
+			(xy 140.97 35.56) (xy 143.51 35.56)
 		)
 		(stroke
 			(width 0)
@@ -10643,6 +10920,16 @@
 			(type default)
 		)
 		(uuid "b0693296-ed6c-4e14-bdaa-7baecb0b3670")
+	)
+	(wire
+		(pts
+			(xy 199.39 257.81) (xy 187.96 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0da76be-ada0-4361-a778-0f9fb24d41ad")
 	)
 	(wire
 		(pts
@@ -10696,7 +10983,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 31.75) (xy 154.94 31.75)
+			(xy 140.97 30.48) (xy 143.51 30.48)
 		)
 		(stroke
 			(width 0)
@@ -10723,6 +11010,16 @@
 			(type default)
 		)
 		(uuid "b4db461e-0e95-4a46-8e22-84a888500ccd")
+	)
+	(wire
+		(pts
+			(xy 184.15 34.29) (xy 184.15 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b504e3fb-9f11-46c7-8c3d-9785bcc7f5e8")
 	)
 	(wire
 		(pts
@@ -10996,7 +11293,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 49.53) (xy 236.22 49.53)
+			(xy 233.68 49.53) (xy 240.03 49.53)
 		)
 		(stroke
 			(width 0)
@@ -11086,7 +11383,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 34.29) (xy 171.45 34.29)
+			(xy 140.97 33.02) (xy 160.02 33.02)
 		)
 		(stroke
 			(width 0)
@@ -11246,6 +11543,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 26.67) (xy 184.15 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd0c99d2-fe48-4d68-864f-1458fa822b74")
+	)
+	(wire
+		(pts
 			(xy 81.28 158.75) (xy 78.74 158.75)
 		)
 		(stroke
@@ -11276,7 +11583,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 52.07) (xy 236.22 52.07)
+			(xy 233.68 52.07) (xy 247.65 52.07)
 		)
 		(stroke
 			(width 0)
@@ -11466,6 +11773,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 26.67) (xy 203.2 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e784cd5d-df8f-434b-998d-458f79b1c2ff")
+	)
+	(wire
+		(pts
 			(xy 388.62 114.3) (xy 388.62 113.03)
 		)
 		(stroke
@@ -11503,6 +11820,16 @@
 			(type default)
 		)
 		(uuid "e8909eed-bd13-4fa9-aab9-63f18c98f431")
+	)
+	(wire
+		(pts
+			(xy 177.8 35.56) (xy 181.61 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e95d1186-5049-41af-b6c6-3c3bfc4fec3a")
 	)
 	(wire
 		(pts
@@ -11616,7 +11943,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 39.37) (xy 154.94 39.37)
+			(xy 140.97 38.1) (xy 143.51 38.1)
 		)
 		(stroke
 			(width 0)
@@ -11894,8 +12221,8 @@
 		)
 		(uuid "03ff83e1-597a-4ba1-87b6-6a1b0f860d50")
 	)
-	(label "oled_i2c_sda"
-		(at 154.94 39.37 0)
+	(label "i2c_sda"
+		(at 143.51 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12114,8 +12441,8 @@
 		)
 		(uuid "5a23d9ec-bce2-453c-8751-3e2f4a6989c6")
 	)
-	(label "oled_i2c_scl"
-		(at 154.94 36.83 0)
+	(label "i2c_scl"
+		(at 143.51 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12134,7 +12461,7 @@
 		)
 		(uuid "5f958715-8668-434e-9232-6eb08385d3f3")
 	)
-	(label "oled_i2c_sda"
+	(label "i2c_sda"
 		(at 200.66 72.39 180)
 		(effects
 			(font
@@ -12154,8 +12481,8 @@
 		)
 		(uuid "61f001d6-d7d2-4e28-ab8a-92efafb31008")
 	)
-	(label "oled_i2c_scl"
-		(at 236.22 49.53 0)
+	(label "i2c_scl"
+		(at 240.03 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12205,7 +12532,7 @@
 		(uuid "80876a61-33e1-441f-be1a-d95c38ed6bc9")
 	)
 	(label "buzzer"
-		(at 236.22 52.07 0)
+		(at 257.81 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12284,7 +12611,7 @@
 		)
 		(uuid "9d50f7c9-2200-467d-9cb3-51a67c498ddf")
 	)
-	(label "adc_i2c_scl"
+	(label "i2c_scl"
 		(at 231.14 137.16 180)
 		(effects
 			(font
@@ -12564,7 +12891,7 @@
 		)
 		(uuid "ede0ca62-9811-44ef-aba6-c473926c071b")
 	)
-	(label "adc_i2c_sda"
+	(label "i2c_sda"
 		(at 231.14 142.24 180)
 		(effects
 			(font
@@ -13335,250 +13662,6 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_4ms_IC:LM358")
-		(at 204.47 194.31 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "03716b3a-9b8c-4ca8-8450-878e1163fda5")
-		(property "Reference" "U8"
-			(at 200.66 195.5801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LM358"
-			(at 200.66 193.0401 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
-			(at 204.47 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LM358 Dual Opamp TSSOP-8"
-			(at 204.47 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Specifications" "LM358 Dual Opamp"
-			(at 201.93 202.184 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB ID" "C7951"
-			(at 204.47 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d875b72e-65fa-4995-9d1c-af76bacca6db")
-		)
-		(pin "8"
-			(uuid "1846331b-b8ea-4111-a658-07f29d612e22")
-		)
-		(pin "2"
-			(uuid "62ebe366-906b-45ed-ba2d-be8214550df8")
-		)
-		(pin "4"
-			(uuid "c618e905-3039-4f99-ba59-0783d7c42a65")
-		)
-		(pin "5"
-			(uuid "2eb810c9-41d5-454b-bf88-943a221cdfd4")
-		)
-		(pin "7"
-			(uuid "9fde5572-124c-46c6-8fc2-6022bcaa0b47")
-		)
-		(pin "6"
-			(uuid "b8bd0e9f-820d-4a3c-8cd7-6955e64f4a1a")
-		)
-		(pin "3"
-			(uuid "5227f36e-6b12-4580-b832-1d558bb12a57")
-		)
-		(instances
-			(project "smart_db_remote_control"
-				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
-					(reference "U8")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_4ms_IC:LM358")
-		(at 120.65 207.01 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "03951355-4e13-4483-b392-ffbb71a4f0ad")
-		(property "Reference" "U8"
-			(at 120.65 196.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 120.65 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
-			(at 120.65 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LM358 Dual Opamp TSSOP-8"
-			(at 120.65 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Specifications" "LM358 Dual Opamp"
-			(at 118.11 199.136 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB ID" "C7951"
-			(at 120.65 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d875b72e-65fa-4995-9d1c-af76bacca6db")
-		)
-		(pin "8"
-			(uuid "1846331b-b8ea-4111-a658-07f29d612e22")
-		)
-		(pin "2"
-			(uuid "62ebe366-906b-45ed-ba2d-be8214550df8")
-		)
-		(pin "4"
-			(uuid "c618e905-3039-4f99-ba59-0783d7c42a65")
-		)
-		(pin "5"
-			(uuid "2eb810c9-41d5-454b-bf88-943a221cdfd4")
-		)
-		(pin "7"
-			(uuid "9fde5572-124c-46c6-8fc2-6022bcaa0b47")
-		)
-		(pin "6"
-			(uuid "b8bd0e9f-820d-4a3c-8cd7-6955e64f4a1a")
-		)
-		(pin "3"
-			(uuid "5227f36e-6b12-4580-b832-1d558bb12a57")
-		)
-		(instances
-			(project "smart_db_remote_control"
-				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
-					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -17431,6 +17514,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 181.61 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d0e767d-39c9-45f6-9403-7fac1d71a1d1")
+		(property "Reference" "#PWR052"
+			(at 181.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 181.61 40.64 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 181.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4839b1c3-b6b7-4fb0-bf6b-e8aad743c10d")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 119.38 252.73 0)
 		(unit 1)
@@ -17507,6 +17668,88 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 187.96 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "409df5be-9fde-4058-b8c0-72f0087f8577")
+		(property "Reference" "C18"
+			(at 191.77 249.3009 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "50u"
+			(at 191.77 251.8409 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 188.9252 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 187.96 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3313d32-d14d-4c46-83f0-9825a22938e5")
+		)
+		(pin "2"
+			(uuid "6352d4e8-9d4f-47ed-85a4-afaa36dfff3a")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -18264,7 +18507,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 187.96 251.46 0)
+		(at 199.39 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18275,7 +18518,7 @@
 		(fields_autoplaced yes)
 		(uuid "49bff69d-04a1-456c-b744-06489bdef8bb")
 		(property "Reference" "C3"
-			(at 191.77 250.1899 0)
+			(at 203.2 250.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18286,7 +18529,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 191.77 252.7299 0)
+			(at 203.2 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18297,7 +18540,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 188.9252 255.27 0)
+			(at 200.3552 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18308,7 +18551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 251.46 0)
+			(at 199.39 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18319,7 +18562,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 187.96 251.46 0)
+			(at 199.39 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19346,6 +19589,163 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_4ms_IC:MCP6002")
+		(at 171.45 207.01 0)
+		(mirror x)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "573cf20e-30c7-400b-9490-2a1393381719")
+		(property "Reference" "U10"
+			(at 172.974 199.136 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6002"
+			(at 172.72 201.168 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
+			(at 185.166 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/282/1/MCP6001_1R_1U_2_4_1_MHz_Low_Power_Op_Amp_DS20001733L.pdf"
+			(at 197.358 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 189.992 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specifications" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 168.91 199.136 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 168.91 197.612 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Part Number" "MCP6002-I/SN"
+			(at 168.91 196.088 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB ID" "C52064"
+			(at 171.45 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
+			(at 168.91 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "7d70b182-a3f3-4a3f-89d0-4e93e264885a")
+		)
+		(pin "7"
+			(uuid "f474cb6c-54a9-4716-96b3-aa628c6d31c2")
+		)
+		(pin "8"
+			(uuid "cb14d5f0-b4c4-4034-9aae-fb4a694dfd18")
+		)
+		(pin "4"
+			(uuid "49c06d19-b18a-4ffc-a2e6-a35fb3d0c312")
+		)
+		(pin "5"
+			(uuid "1b5e15cf-b4d4-41e3-b32c-aaa34bd16ab2")
+		)
+		(pin "3"
+			(uuid "b85cdfbf-c3d1-467b-b47c-0323628440f5")
+		)
+		(pin "1"
+			(uuid "d42f78e4-1d9a-4ba3-984c-a200af2fec86")
+		)
+		(pin "6"
+			(uuid "136d4aaa-dc27-4d9b-a602-9007df860d0f")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "U10")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 90.17 26.67 0)
 		(unit 1)
@@ -19746,6 +20146,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 177.8 30.48 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60aca4c6-fb4e-4b22-a7a0-3588bad65526")
+		(property "Reference" "C17"
+			(at 173.99 29.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 173.99 31.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 176.8348 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 177.8 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72ee7f06-7789-475c-8a98-5f81a02a6b3e")
+		)
+		(pin "2"
+			(uuid "56c47a56-6282-4481-a993-be39b9a5948c")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 130.81 213.36 0)
 		(unit 1)
@@ -19938,6 +20421,87 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "666778e2-8417-4527-adc6-1224605e0f98")
+		(property "Reference" "C16"
+			(at 185.42 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22n"
+			(at 185.42 32.766 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 185.1152 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61374bfc-da0e-4c7c-9ce9-0e809b39f96b")
+		)
+		(pin "2"
+			(uuid "5cbde9a7-171d-40d5-a4b6-4f66ba1f5c1b")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -20266,6 +20830,165 @@
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "U4")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_4ms_IC:MCP6002")
+		(at 204.47 194.31 0)
+		(mirror y)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70ead076-f016-4b88-ac49-03ca1abaf5a0")
+		(property "Reference" "U10"
+			(at 200.66 193.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6002"
+			(at 200.66 195.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
+			(at 190.754 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/282/1/MCP6001_1R_1U_2_4_1_MHz_Low_Power_Op_Amp_DS20001733L.pdf"
+			(at 178.562 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 185.928 232.664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specifications" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 207.01 202.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 207.01 203.708 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Part Number" "MCP6002-I/SN"
+			(at 207.01 205.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB ID" "C52064"
+			(at 204.47 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
+			(at 207.01 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "7d70b182-a3f3-4a3f-89d0-4e93e264885a")
+		)
+		(pin "7"
+			(uuid "f474cb6c-54a9-4716-96b3-aa628c6d31c2")
+		)
+		(pin "8"
+			(uuid "cb14d5f0-b4c4-4034-9aae-fb4a694dfd18")
+		)
+		(pin "4"
+			(uuid "49c06d19-b18a-4ffc-a2e6-a35fb3d0c312")
+		)
+		(pin "5"
+			(uuid "1b5e15cf-b4d4-41e3-b32c-aaa34bd16ab2")
+		)
+		(pin "3"
+			(uuid "b85cdfbf-c3d1-467b-b47c-0323628440f5")
+		)
+		(pin "1"
+			(uuid "d42f78e4-1d9a-4ba3-984c-a200af2fec86")
+		)
+		(pin "6"
+			(uuid "136d4aaa-dc27-4d9b-a602-9007df860d0f")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "U10")
+					(unit 3)
 				)
 			)
 		)
@@ -21314,7 +22037,7 @@
 	)
 	(symbol
 		(lib_id "B4B-XH-A:B4B-XH-A")
-		(at 144.78 36.83 180)
+		(at 133.35 35.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21325,7 +22048,7 @@
 		(fields_autoplaced yes)
 		(uuid "7eb78461-3683-431f-82a6-8fcbacd19f3f")
 		(property "Reference" "J5"
-			(at 144.78 24.13 0)
+			(at 133.35 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21335,7 +22058,7 @@
 			)
 		)
 		(property "Value" "OLED"
-			(at 144.78 26.67 0)
+			(at 133.35 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21345,7 +22068,7 @@
 			)
 		)
 		(property "Footprint" "footprints_db:JST_B4B-XH-A"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21357,7 +22080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21368,7 +22091,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole 4 position 0.098 (2.50mm)"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21380,7 +22103,7 @@
 			)
 		)
 		(property "MF" "JST Sales"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21392,7 +22115,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "7.00 mm"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21404,7 +22127,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21416,7 +22139,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21428,7 +22151,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21440,7 +22163,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21452,7 +22175,7 @@
 			)
 		)
 		(property "PARTREV" "7/4/21"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21464,7 +22187,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21476,7 +22199,7 @@
 			)
 		)
 		(property "MP" "B4B-XH-A"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21488,7 +22211,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21500,7 +22223,7 @@
 			)
 		)
 		(property "MANUFACTURER" "JST"
-			(at 144.78 36.83 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22579,7 +23302,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 154.94 30.48 0)
+		(at 143.51 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22590,7 +23313,7 @@
 		(fields_autoplaced yes)
 		(uuid "96cbed00-96cb-45a9-bc79-17263b2aae72")
 		(property "Reference" "#PWR016"
-			(at 154.94 34.29 0)
+			(at 143.51 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22601,7 +23324,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 154.94 25.4 0)
+			(at 143.51 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22611,7 +23334,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 30.48 0)
+			(at 143.51 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22622,7 +23345,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 30.48 0)
+			(at 143.51 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22633,7 +23356,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 154.94 30.48 0)
+			(at 143.51 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24695,6 +25418,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 251.46 52.07 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af3543b9-e3e3-426f-8533-595de29d44a9")
+		(property "Reference" "R46"
+			(at 251.46 47.244 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 251.46 49.784 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 50.292 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 251.46 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ae7c6f9-83b1-4871-8fb9-8f3a4f2946a4")
+		)
+		(pin "2"
+			(uuid "3d30a526-2b95-4005-a51d-70a9c8273b19")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 140.97 213.36 270)
 		(unit 1)
@@ -25093,7 +25896,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 171.45 34.29 0)
+		(at 160.02 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25104,7 +25907,7 @@
 		(fields_autoplaced yes)
 		(uuid "b915c7f8-9d7c-48ff-ac94-a11f521a3b93")
 		(property "Reference" "#PWR015"
-			(at 171.45 40.64 0)
+			(at 160.02 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25115,7 +25918,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 38.1 0)
+			(at 160.02 36.83 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -25125,7 +25928,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 34.29 0)
+			(at 160.02 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25136,7 +25939,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 34.29 0)
+			(at 160.02 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25147,7 +25950,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 171.45 43.18 0)
+			(at 160.02 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26344,128 +27147,6 @@
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "RL3")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_4ms_IC:LM358")
-		(at 171.45 207.01 0)
-		(mirror x)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c959bcc0-2f74-48c3-bb9a-1cb22715628f")
-		(property "Reference" "U8"
-			(at 171.45 196.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 171.45 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
-			(at 171.45 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LM358 Dual Opamp TSSOP-8"
-			(at 171.45 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Specifications" "LM358 Dual Opamp"
-			(at 168.91 199.136 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "JLCPCB ID" "C7951"
-			(at 171.45 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d875b72e-65fa-4995-9d1c-af76bacca6db")
-		)
-		(pin "8"
-			(uuid "1846331b-b8ea-4111-a658-07f29d612e22")
-		)
-		(pin "2"
-			(uuid "62ebe366-906b-45ed-ba2d-be8214550df8")
-		)
-		(pin "4"
-			(uuid "c618e905-3039-4f99-ba59-0783d7c42a65")
-		)
-		(pin "5"
-			(uuid "2eb810c9-41d5-454b-bf88-943a221cdfd4")
-		)
-		(pin "7"
-			(uuid "9fde5572-124c-46c6-8fc2-6022bcaa0b47")
-		)
-		(pin "6"
-			(uuid "b8bd0e9f-820d-4a3c-8cd7-6955e64f4a1a")
-		)
-		(pin "3"
-			(uuid "5227f36e-6b12-4580-b832-1d558bb12a57")
-		)
-		(instances
-			(project "smart_db_remote_control"
-				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
-					(reference "U8")
-					(unit 2)
 				)
 			)
 		)
@@ -28512,6 +29193,163 @@
 			(project "smart_db_remote_control"
 				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_4ms_IC:MCP6002")
+		(at 120.65 207.01 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f17b2257-987b-4e8d-a910-a95913a937c6")
+		(property "Reference" "U10"
+			(at 121.92 199.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP6002"
+			(at 121.92 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm"
+			(at 134.366 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/282/1/MCP6001_1R_1U_2_4_1_MHz_Low_Power_Op_Amp_DS20001733L.pdf"
+			(at 146.558 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 139.192 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specifications" "1 MHz, Low-Power Rail-to-Rail I/O Op-Amp, 1.8V-5.5V, Dual"
+			(at 118.11 199.136 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 118.11 197.612 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Part Number" "MCP6002-I/SN"
+			(at 118.11 196.088 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "JLCPCB ID" "C52064"
+			(at 120.65 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
+			(at 118.11 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "7d70b182-a3f3-4a3f-89d0-4e93e264885a")
+		)
+		(pin "7"
+			(uuid "f474cb6c-54a9-4716-96b3-aa628c6d31c2")
+		)
+		(pin "8"
+			(uuid "cb14d5f0-b4c4-4034-9aae-fb4a694dfd18")
+		)
+		(pin "4"
+			(uuid "49c06d19-b18a-4ffc-a2e6-a35fb3d0c312")
+		)
+		(pin "5"
+			(uuid "1b5e15cf-b4d4-41e3-b32c-aaa34bd16ab2")
+		)
+		(pin "3"
+			(uuid "b85cdfbf-c3d1-467b-b47c-0323628440f5")
+		)
+		(pin "1"
+			(uuid "d42f78e4-1d9a-4ba3-984c-a200af2fec86")
+		)
+		(pin "6"
+			(uuid "136d4aaa-dc27-4d9b-a602-9007df860d0f")
+		)
+		(instances
+			(project "smart_db_remote_control"
+				(path "/179744a7-73ae-4156-a4af-5c3f514ac367"
+					(reference "U10")
 					(unit 1)
 				)
 			)

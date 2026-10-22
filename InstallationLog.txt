@@ -1,0 +1,14 @@
+************************************* Invoked: Wed Sep 2 09:50:01 2026
+[0] Arguments: C:\Users\INNOV8~1\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20260611\msys2-x86_64-20260611.exe, install, --confirm-command, --root, C:\msys64
+[9] Operations sanity check succeeded.
+[25] Using metadata cache from "C:/Users/INNOV8HUB230625/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[25] Found 0 cached items.
+[37] Loaded control script ":/metadata/installer-config/control_js"
+[38] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
+************************************* Invoked: Wed Sep 2 09:50:10 2026
+[0] Arguments: C:\Users\INNOV8~1\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20260611\msys2-x86_64-20260611.exe, install, --confirm-command, --root, C:\msys64
+[11] Operations sanity check succeeded.
+[14] Using metadata cache from "C:/Users/INNOV8HUB230625/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[14] Found 0 cached items.
+[17] Loaded control script ":/metadata/installer-config/control_js"
+[17] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
