@@ -1,33 +1,36 @@
 # Smart DB Remote Control
 
-A personal WiFi-controlled 4-channel relay system for switching mains-connected appliances. The project is a self-contained hardware, firmware, and enclosure design built around an ESP32-S3, intended as a learning and workshop build — not employer or client work.
+A personal Wi-Fi-controlled four-channel relay system for switching mains-connected appliances. The project includes a KiCad hardware design and is intended as a learning and workshop build, not employer or client work.
 
-## Hardware summary
+## Current design
 
-- **Controller:** ESP32-S3 (WiFi), firmware to be developed later with ESP-IDF / FreeRTOS.
-- **Outputs:** 4-channel relay module for switching mains-connected loads.
-- **Isolation:** mains-side switching is isolated from the low-voltage logic (optocouplers / isolated supply). Exact isolation ratings are tracked in `docs/safety.md` and are not finalized.
+- **Controller:** ESP32-WROOM development module shown in the main schematic. The README and design should be reconciled before changing to another ESP32 variant.
+- **Outputs:** Four relay channels with optocoupler interfaces and override-sensing signals.
+- **Sensing:** Current-sensing and voltage-sensing schematic sheets.
+- **Power and returns:** The intended split is MCU and sensor returns on `GND1`, with relay driver/coil returns on AUX `GND2` through the optocoupler stage. The voltage-sensing sheet is on the MAIN domain. Its MCP6002 supply selector offers 3.3 V or 5 V; use 3.3 V for a direct ESP32-WROOM input unless the signal is otherwise limited. Verify domain separation and safety in the netlist and PCB layout before energizing.
+- **Design state:** KiCad schematics and custom libraries are present. The PCB file is currently empty; no routed or fabricated board is included.
 
 ## Repository layout
 
 | Path | Contents |
 |------|----------|
-| `docs/` | Design decisions, mistakes log, safety architecture, changelog, photos |
-| `hardware/kicad/` | KiCad schematic and PCB project |
-| `hardware/datasheets/` | Vendor PDFs referenced by the design |
-| `firmware/` | ESP-IDF project (not started) |
-| `enclosure/cad/` | CAD source for the enclosure |
-| `enclosure/stl/` | Printable STL exports |
-| `releases/` | Built `firmware.bin` files staged before a GitHub Release |
+| `AGENTS.md` | Repository instructions for AI agents and contributors |
+| `prompt.txt` | Reusable prompt template for hardware changes |
+| `docs/` | Design decisions, safety architecture, changelog, lessons learned, and reference material |
+| `hardware/kicad/` | KiCad schematic sheets, PCB project, symbols, footprints, and 3D models |
+| `hardware/datasheets/` | Vendor datasheets referenced by the design |
+| `firmware/` | Firmware placeholder; implementation has not started |
+| `enclosure/` | CAD and STL placeholders; enclosure design has not started |
+| `releases/` | Reserved for release artifacts |
+
+## Project status
+
+The repository has progressed beyond initial scaffolding: the electrical schematics and component libraries are in place. The intended MAIN/AUX ground split is documented, but netlist/ERC review and PCB layout verification are still pending. The PCB is empty, firmware is not started, and enclosure CAD is not started. See `docs/safety.md` for unresolved safety and installation decisions.
 
 ## Naming convention
 
-Use **snake_case** for all folders, files, and (later) firmware variables and functions. Do not use camelCase, kebab-case, or spaces. Apply this from the first commit onward.
+Use **snake_case** for project folders, files, and firmware variables and functions where tool conventions allow it. Keep vendor-mandated names and KiCad-generated names when renaming would break references.
 
-## Status
+## Safety
 
-**Phase:** repository scaffolding only. No schematic, PCB, firmware, or enclosure design has been started.
-
-## Safety notice
-
-This project involves **mains voltage switching**. Anyone replicating the hardware should have the mains-side wiring inspected by a **qualified electrician** before energizing. Read `docs/safety.md` before working on or building this system.
+This project involves mains voltage. Treat mains-side conductors as live until proven isolated. Do not energize a build until a qualified electrician has inspected the mains-side wiring. Read `docs/safety.md` before working on or building the system. The schematic is not, by itself, evidence that a design is safe or compliant.

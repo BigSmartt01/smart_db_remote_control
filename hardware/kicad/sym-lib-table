@@ -14,4 +14,5 @@
 	(lib (name "ZMPT101B") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/ZMPT101B.kicad_sym") (options "") (descr ""))
 	(lib (name "ADS1115IDGST") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/ADS1115IDGST.kicad_sym") (options "") (descr ""))
 	(lib (name "SJ2-35813A-SMT-TR") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/SJ2-35813A-SMT-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "4628") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/4628.kicad_sym") (options "") (descr ""))
 )

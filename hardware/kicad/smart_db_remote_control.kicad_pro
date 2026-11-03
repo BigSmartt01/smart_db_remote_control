@@ -234,7 +234,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -429,13 +429,25 @@
         "uuid": "179744a7-73ae-4156-a4af-5c3f514ac367"
       }
     ],
-    "used_designators": "U1-10,T1,#PWR1-52,D1-9,RL2-4,Q1-4,#FLG1-4,R1-46,J1-18,BZ1,PS1-2,RV1-2,F1,C1-3,C5-18,IC1",
+    "used_designators": "U1-12,T1,#PWR1-61,D1-9,RL1-4,Q1-4,#FLG1-5,R1-52,J1-22,BZ1,PS1-2,RV1-2,F1-2,C1-3,C5-21,IC1",
     "variants": []
   },
   "sheets": [
     [
       "179744a7-73ae-4156-a4af-5c3f514ac367",
       "smart_db_remote_control"
+    ],
+    [
+      "366a9784-de83-4128-8a4b-d0f951d69227",
+      "current_sensing"
+    ],
+    [
+      "7cece785-b153-463a-845f-c86267174aa5",
+      "connectors & relays"
+    ],
+    [
+      "7e9721ba-3931-41d1-8268-09634792710c",
+      "voltage_sensing"
     ]
   ],
   "text_variables": {},

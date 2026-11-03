@@ -1,0 +1,53 @@
+SMART DB REMOTE CONTROL - PROMPT
+
+[GROK SUGGESTIONS TO BE REVIEWED]
+Must-fix before layout
+
+1. Mains into the ZMPT sheet is not connected across sheets. Page 4 uses local labels AC_LIVE / AC_NEUTRAL. Page 1 uses the same names as local labels. Local labels do not cross hierarchical sheets. T1’s primary is floating relative to the inlet unless you add hierarchical pins or global labels.
+
+2. Single GND symbol on every sheet. Isolated MAIN/AUX supplies are shorted in the netlist. You need GND_MAIN and GND_AUX (and keep creepage between them). Same-GND also defeats the PC817 isolation on the LED side.
+
+3. U5 and U8 are LD1117S50 (fixed 5.0 V) but their outputs are labelled +3V3 MAIN / +3V3 AUX. That will put 5 V on nets and parts that assume 3.3 V (ESP32, ADS1115, CT divider). Use LD1117S33 (or AMS1117-3.3) and keep the 5 V rails as the HLK outputs.
+
+4. MCP6002 on +5 V AUX, zmpt_sig into the ESP32 ADC. A 5 V op-amp can drive past 3.3 V. Either run U10 from 3.3 V AUX, or clamp/divide the output. ESP32 ADC is also a weak place for metering; AIN leftover on ADS1115 is the better home if you can spare a channel (you currently use all four for CTs).
+
+Should-fix
+
+5. CT filter vs your own reference drawing. Drawing: 100 nF to midpoint. Schematic: 10 µF polarized (C10/C11/C19/C20) and several empty footprints on the passives. 10 µF will kill 50 Hz amplitude and add polarity risk. Match 100 nF NP0/X7R to midpoint, not GND.
+
+6. Hierarchical pin directions on the relay sheet. override*_sense is marked input on the parent block. Those signals originate on the child and go to the MCU, so they should be output on the sheet (ERC will complain).
+
+7. Many passives have no footprint on current/voltage sheets. ERC/netlist will pass; PCB will not.
+
+8. Root title block still dated 2026-08-19; children are 2026-10-26. Rev 1.0 on all of them.
+
+9. IC1 still in used designators with no obvious instance; leftover from LM358.
+
+Safety / mains (from docs/safety.md still TODO)
+
+• Fuse F1 + RV1 on the inlet is present; confirm F1 rating and that both HLK primaries sit after the isolator/fuse.
+• SMIH contact rating vs load, creepage, and override independence still not recorded.
+• ZMPT primary is mains; keep it in the mains zone even though the secondary is SELV.
+
+Requested change / review:
+[Paste the complete suggestion or change request here.]
+
+Goal:
+[What should be true when the work is complete?]
+
+Constraints or preferences:
+[Parts to keep, parts to avoid, cost/size limits, region, or other constraints. Write `none specified` if there are none.]
+
+Project context:
+- This is a personal Wi-Fi-controlled four-channel mains relay project.
+- The current KiCad schematic uses an ESP32-WROOM development module and includes relay/override circuitry, current sensing, voltage sensing, and HLK-5M05 supply modules.
+- Schematic sheets and custom libraries are present. The PCB is currently empty; firmware and enclosure design have not started.
+- `docs/safety.md` tracks unresolved ratings, clearances, wiring, enclosure separation, override, and power-supply details.
+
+Instructions:
+- Read `AGENTS.md` and inspect the relevant project files and datasheets before editing.
+- Apply the requested hardware changes in the appropriate source files. Keep schematic, PCB, libraries, and documentation consistent where relevant.
+- Update every document whose information is affected, including `README.md`, relevant `docs/` files, and `docs/changelog.md` for meaningful changes.
+- Verify the edited files using checks appropriate to the change. State exactly what was checked and what remains unverified; do not claim `confirmed working` without evidence.
+- Do not invent component specifications, safety ratings, compliance, or test results. Record unresolved items in `docs/safety.md`.
+- Summarize changed files, key design decisions, verification performed, and remaining questions or risks.
